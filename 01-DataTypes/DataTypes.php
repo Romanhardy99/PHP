@@ -79,7 +79,7 @@ NEWDOC;
 		<pre>
 			<?php
 				var_dump(12.3);	
-				echo is_int(12.3);
+				var_dump(is_int(12.3));
 				echo (int)12.4;
 			?>
 		</pre>
