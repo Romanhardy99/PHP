@@ -10,6 +10,9 @@
     <a href="https://www.youtube.com/watch?v=LFQnjWttTmg">C++ Website</a>
     <ol>
         <li> <a href="01-DataTypes/DataTypes.php">Типы данных</a></li>
+        <li>    <a href="02-Operators/Operators.php">Операторы</a></li>
+        <li>    <a href="03-Arrays/Arrays.php">Массивы</a></li>
+        <li>    <a href="04-Functions/Functions.php">Функции</a></li>
     </ol>
 </body>
 </html>
