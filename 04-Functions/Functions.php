@@ -23,10 +23,13 @@ function add(int $a,int $b):int | float
 function cat(String $left, String $right, String $delimiter = '') : String
 {
     static $last_delimiter = '';
-    if($delimiter != '')$last_delimiter = $delimiter;
+
+    if($delimiter != '')
+        $last_delimiter = $delimiter;
+
     return $left .  $last_delimiter . $right;
 }
-function print_value($value)
+function print_value($value):void
 {
     echo $value . '<br>';
 }

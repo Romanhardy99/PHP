@@ -14,15 +14,19 @@ $title = "Массивы";
     <pre>
     <?php
         $arr1 = array(3, 5, 8, 13,12);
+        //$arr1 = array[3, 5, 8, 13,12]; равнозначное объявление
         var_dump($arr1);
+
         $arr1[] = 34;
         $arr1[] = 55;
         $arr1[] = 89;
-        for($i=0; $i<count($arr1);$i++)
+
+        for($i=0; $i<count($arr1);$i++) //count() - функция возвращает количество элементов массива
         {
             echo $arr1[$i] . "\t";
         }
         echo '<br>';
+
         $arr2 = 
         [
             true,
@@ -31,7 +35,9 @@ $title = "Массивы";
             "Винни-пух"
         ];
         var_dump($arr2);
+
         unset($arr2[count($arr2)-1]);
+
         foreach($arr2 as $element)
         {
             echo "{$element}\t";
@@ -54,7 +60,7 @@ $title = "Массивы";
             "Декабрь"     => 12,
         );
         var_dump($map1);
-echo $map1["Май"];
+        echo $map1["Май"];
         echo '<br>';
         $i_arr_2 = 
         [
