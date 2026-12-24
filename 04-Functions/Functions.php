@@ -33,6 +33,13 @@ function print_value($value):void
 {
     echo $value . '<br>';
 }
+function Factorial(int $n):int
+{
+   // if($n < 0)return 0;
+    return $n < 0 ? 0 : $n == 0 ? 1 : $n * Factorial($n-1);
+   // if($n = 0=0)return 1;
+   // else return $n * Factorial($n - 1);
+}
 ?>
 <!DOCTYPE html>
 
@@ -44,6 +51,7 @@ function print_value($value):void
 <body>
     <h2>
     <?php
+        echo Factorial(5);
       // print_value($a);
        $a = 2.77;
        $b = 3.14156;
