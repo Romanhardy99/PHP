@@ -31,6 +31,7 @@ $title = "Домашнее задание";
     echo '<hr>';
     ?>
     </pre>
+
     <h1>Вывести FillRand()</h1>
     <pre>
     <?php
@@ -44,8 +45,37 @@ $title = "Домашнее задание";
     }
     $arr2 = [0,0,0,0,0];
     FillRand($arr2,10,50);
-    var_dump($arr2);
+    
+    foreach ($arr2 as $value)
+    {
+        echo $value . ' ';
+    }
+
+    //var_dump($arr2);
+    echo '<hr>';
     ?>
     </pre>
+    
+    <h1> Написать функции, которые находят:</h1>
+    <?php
+    $arr3 = [ 13, 15, 22, 55, 88, 100];
+    function sumElement(array $arr3):int|float
+    {
+        $sum = 0;
+
+        foreach($arr3 as $value)
+        {
+            $sum += $value;
+        }
+        return $sum;
+    }
+    ?>
+    <ul>
+	    <li>-сумму элементов массива: <?=sumElement($arr3)?>;</li>
+	    <li>-среднее-арифметическое элементов массива;</li>
+	    <li>-минимальное и максимальное значение в массиве;</li>
+	    <li>-сортирую массив в порядке возрастания;</li>
+    <ul>
+    <pre>
 </body>
 </html>
